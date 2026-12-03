@@ -109,7 +109,7 @@ parts.PRODUCTS_HOME = grouped();
 // A work that is not out yet (soon: true) is a grey card with «Скоро» on it and no link.
 const appItems = () => P.apps.map((a, i) => {
   const link = a.url && !a.soon;
-  const inner = '<span class="w-sq"' + (a.soon ? "" : ' style="background:' + a.bg + '"') + '><img loading="lazy" decoding="async" src="/assets/' + a.img + '" alt="" width="800" height="800">' +
+  const inner = '<span class="w-sq"' + (a.soon ? "" : ' style="background:' + a.bg + '"') + '><img loading="lazy" decoding="async" src="/assets/' + a.img + '" alt="" width="800" height="800"' + (a.fit === "contain" ? ' style="object-fit:contain"' : "") + '>' +
     (a.soon ? '<span class="w-soon">Скоро</span>' : link ? '<span class="go" aria-hidden="true">' + ico("i-out") + "</span>" : "") + "</span>" +
     '<span class="w-t"><span class="w-k">' + (a.tag || "") + '</span><b>' + a.name + '</b><span class="w-l">' + a.line + "</span></span>";
   return '<li class="rv' + (i % 3 ? " d" + (i % 3) : "") + '">' + (link ? '<a class="work" href="' + a.url + '" target="_blank" rel="noopener">' + inner + "</a>"

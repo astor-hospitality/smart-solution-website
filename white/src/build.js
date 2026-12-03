@@ -197,7 +197,7 @@ function page(dir, title, desc, main, current, group, css) {
   fs.writeFileSync(path.join(outDir, "index.html"), html);
 }
 page("services", "Что мы создаём — Smart Soultion", "Сайты, приложения, ИИ-боты, интеграции и внутренние системы для бизнеса.", overviewMain(), "/services/");
-page("works", "Наши работы — Smart Soultion", "Gustable, Movable, Astor, SnekIT, VEDAL, C3AG: продукты, которые сделала студия Smart Soultion.",
+page("works", "Наши работы — Smart Soultion", "VEDAL, Astor, C3AG, Movable, Gustable и МТС · Алтай: продукты и сайты, которые сделала команда Smart Soultion.",
   '<section class="sec wrap ptop" id="home"><div class="head rv"><p class="lbl">Работы</p><h1 class="m">Наши работы</h1>' +
   '<p class="lead">Свои продукты и сайты, которые мы сделали для клиентов.</p></div><ul class="cases">' + appItems() + "</ul></section>" + contactFor("Сайт"),
   "/works/", "apps");

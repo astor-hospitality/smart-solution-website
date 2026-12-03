@@ -207,7 +207,7 @@ module.exports = {
   // Our works: square covers on the home page strip and on /works/. tag = the caption above the name, bg = the cover's own black.
   apps: [
     { name: "VEDAL", tag: "Сайт", line: "Сайт российского производителя оборудования для неонатологии и реанимации.", url: "https://vedal-med.ru", img: "app-vedal-cover.jpg", bg: "#0b0b0d" },
-    { name: "МТС · Алтай", tag: "Сайт и Telegram-бот", line: "Командой разработали сайт экспедиции, регистрацию участников, кабинет организатора и Telegram-бота.", url: "https://altaimts.ru/", img: "app-altai-site-cover.jpg", bg: "#122538", fit: "contain" },
+    { name: "МТС · Алтай", tag: "Сайт и Telegram-бот", line: "Командой разработали сайт экспедиции, регистрацию участников, кабинет организатора и Telegram-бота.", url: "https://altaimts.ru/", img: "app-altai-black.svg", bg: "#000", fit: "contain" },
     { name: "Astor", tag: "ИИ-сервис", line: "Помогает ресторанам и отелям: принимает запросы гостей и передаёт задачи команде.", url: "https://astor-ai.ru/", img: "astor.jpg", bg: "#08090d" },
     { name: "C3AG", tag: "Сайт", line: "Сайт студии видеопродакшна полного цикла.", url: "https://c3ag.ru", img: "app-c3ag-cover.jpg", bg: "#0b0b0d" }, // the mark from their site icon on Vercel (c3-agncy), on black like the others — his word 2026-10-22
     { name: "Movable", tag: "Приложение", line: "Собирает план тренировок под цель, время и самочувствие.", url: "https://movables.xyz", img: "app-movable-cover.jpg", bg: "#0b0b0d" },
